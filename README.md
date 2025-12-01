@@ -164,18 +164,18 @@ DATABASE_URL=your_neon_postgres_connection_url_here
 
 ## 📸 Screenshots
 
-> Add two screenshots inside:  
-> `travelproject/public/`
+### 🏠 Home Page
+![Home Page](./public/HomePage.png)
 
-### 🖼 Screenshot 1 – Home Page
-```md
-![Home Page](./public/screen1.png)
-```
+---
 
-### 🖼 Screenshot 2 – Dashboard
-```md
-![Dashboard](./public/screen2.png)
-```
+### 📊 Dashboard
+![Dashboard](./public/Dashboard.png)
+
+---
+
+### 🗺️ Trip Details
+![Trip Details](./public/TripDetails.png)
 
 ---
 
